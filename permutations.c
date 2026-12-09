@@ -12,20 +12,19 @@
 #include <stdlib.h>
 #include "permutations.h"
 
+void swap(int *a, int *b)
+{
+  int temp;
 
-/***************************************************/
-/* Function: random_num Date: 7/10/2026            */
-/* Authors: Rodrigo Lopez                          */
-/*                                                 */
-/* Rutine that generates a random number           */
-/* between two given numbers                       */
-/*                                                 */
-/* Input:                                          */
-/* int inf: lower limit                            */
-/* int sup: upper limit                            */
-/* Output:                                         */
-/* int: random number                              */
-/***************************************************/
+  if (a == NULL || b == NULL) {
+    return;
+  }
+
+  temp = *a;
+  *a = *b;
+  *b = temp;
+}
+
 int random_num(int inf, int sup)
 {
   if (inf < 0 || inf > sup) {
@@ -35,22 +34,9 @@ int random_num(int inf, int sup)
   return inf + rand() % (sup - inf + 1);
 }
 
-/***************************************************/
-/* Function: generate_perm Date: 7/10/2026         */
-/* Authors: Rodrigo Lopez                          */
-/*                                                 */
-/* Rutine that generates a random permutation      */
-/*                                                 */
-/* Input:                                          */
-/* int n: number of elements in the permutation    */
-/* Output:                                         */
-/* int *: pointer to integer array                 */
-/* that contains the permitation                   */
-/* or NULL in case of error                        */
-/***************************************************/
 int* generate_perm(int N)
 {
-  int i, j, temp;
+  int i, j;
   int *perm;
 
   if (N <= 0) {
@@ -72,29 +58,17 @@ int* generate_perm(int N)
       free(perm);
       return NULL;
     }
-    temp = perm[i];
-    perm[i] = perm[j];
-    perm[j] = temp;
+    swap(&perm[i], &perm[j]);
   }
 
   return perm;
 }
 
-/***************************************************/
-/* Function: generate_permutations Date: 7/10/2026 */
-/* Authors: Rodrigo Lopez                          */
-/*                                                 */
-/* Function that generates n_perms random          */
-/* permutations with N elements                    */
-/*                                                 */
-/* Input:                                          */
-/* int n_perms: Number of permutations             */
-/* int N: Number of elements in each permutation   */
-/* Output:                                         */
-/* int**: Array of pointers to integer that point  */
-/* to each of the permutations                     */
-/* NULL en case of error                           */
-/***************************************************/
+int* generate_permutation(int size)
+{
+  return generate_perm(size);
+}
+
 int** generate_permutations(int n_perms, int N)
 {
   int i, j;
@@ -110,7 +84,7 @@ int** generate_permutations(int n_perms, int N)
   }
 
   for (i = 0; i < n_perms; i++) {
-    perms[i] = generate_perm(N);
+    perms[i] = generate_permutation(N);
     if (perms[i] == NULL) {
       for (j = 0; j < i; j++) {
         free(perms[j]);

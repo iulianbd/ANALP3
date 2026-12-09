@@ -4,7 +4,8 @@ LDLIBS = -lm
 
 PROGRAMS = exercise1 \
            exercise2 \
-           exercise3
+           exercise3 \
+		   apartado5
 
 all: $(PROGRAMS)
 
@@ -28,6 +29,9 @@ exercise2: exercise2.c gen.o search.o permutations.o
 
 exercise3: exercise3.c gen.o times.o search.o permutations.o
 	$(CC) $(CFLAGS) -o $@ exercise3.c gen.o times.o search.o permutations.o $(LDLIBS)
+
+apartado5: apartado5.c gen.o times.o search.o permutations.o
+	$(CC) $(CFLAGS) -o $@ apartado5.c gen.o times.o search.o permutations.o $(LDLIBS)
 
 clean:
 	rm -f *.o $(PROGRAMS)

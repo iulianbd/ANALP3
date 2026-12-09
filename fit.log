@@ -1,0 +1,1050 @@
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'unif_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uol(x)
+	f_uol(x) = u_ol_a * x + u_ol_b
+fitted parameters initialized with current variable values
+
+   6 8.3676151725e-15  -2.02e-05  4.39e-12    3.693603e-10  -3.369067e-09
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 8.36762e-15
+rel. change during last iteration : -2.02122e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.23412e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.04595e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_ol_a          = 3.6936e-10       +/- 3.561e-12    (0.964%)
+u_ol_b          = -3.36907e-09     +/- 2.209e-08    (655.8%)
+
+correlation matrix of the fit parameters:
+                u_ol_a u_ol_b 
+u_ol_a          1.000 
+u_ol_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'unif_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uob(x)
+	f_uob(x) = u_ob_a * log(x) + u_ob_b
+fitted parameters initialized with current variable values
+
+   4 7.7062944675e-17  -5.66e-02  9.26e-13    8.229787e-09   6.138937e-09
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 7.70629e-17
+rel. change during last iteration : -5.65908e-07
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.10369e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 9.63287e-18
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_ob_a          = 8.22979e-09      +/- 1.411e-09    (17.15%)
+u_ob_b          = 6.13894e-09      +/- 1.192e-08    (194.2%)
+
+correlation matrix of the fit parameters:
+                u_ob_a u_ob_b 
+u_ob_a          1.000 
+u_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'unif_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uoa(x)
+	f_uoa(x) = u_oa_a * x + u_oa_b
+fitted parameters initialized with current variable values
+
+   5 1.0401287403e-14  -6.68e-01  4.39e-11    3.771648e-10   1.242151e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 1.04013e-14
+rel. change during last iteration : -6.68075e-06
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.60577e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.30016e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_oa_a          = 3.77165e-10      +/- 3.97e-12     (1.053%)
+u_oa_b          = 1.24215e-08      +/- 2.463e-08    (198.3%)
+
+correlation matrix of the fit parameters:
+                u_oa_a u_oa_b 
+u_oa_a          1.000 
+u_oa_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'unif_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_unl(x)
+	f_unl(x) = u_nl_a * x + u_nl_b
+fitted parameters initialized with current variable values
+
+   6 2.4418587854e-15  -1.56e-05  4.39e-12    3.642140e-10   1.633693e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 2.44186e-15
+rel. change during last iteration : -1.56259e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.74709e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3.05232e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_nl_a          = 3.64214e-10      +/- 1.923e-12    (0.5281%)
+u_nl_b          = 1.63369e-08      +/- 1.193e-08    (73.05%)
+
+correlation matrix of the fit parameters:
+                u_nl_a u_nl_b 
+u_nl_a          1.000 
+u_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'unif_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_una(x)
+	f_una(x) = u_na_a * x + u_na_b
+fitted parameters initialized with current variable values
+
+   6 1.7815152922e-16  -2.10e-03  4.39e-12    3.697205e-10   2.988247e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 1.78152e-16
+rel. change during last iteration : -2.10446e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.719e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.22689e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_na_a          = 3.6972e-10       +/- 5.195e-13    (0.1405%)
+u_na_b          = 2.98825e-08      +/- 3.224e-09    (10.79%)
+
+correlation matrix of the fit parameters:
+                u_na_a u_na_b 
+u_na_a          1.000 
+u_na_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'pot_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pol(x)
+	f_pol(x) = p_ol_a * x + p_ol_b
+fitted parameters initialized with current variable values
+
+   6 9.8152130691e-17  -5.08e-03  4.39e-12    3.972364e-12   3.292180e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 9.81521e-17
+rel. change during last iteration : -5.07848e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.50272e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.2269e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_ol_a          = 3.97236e-12      +/- 3.856e-13    (9.708%)
+p_ol_b          = 3.29218e-08      +/- 2.393e-09    (7.268%)
+
+correlation matrix of the fit parameters:
+                p_ol_a p_ol_b 
+p_ol_a          1.000 
+p_ol_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'pot_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pob(x)
+	f_pob(x) = p_ob_a * log(x) + p_ob_b
+fitted parameters initialized with current variable values
+
+   4 1.2895549349e-18  -4.12e-01  9.26e-13    3.486372e-09   8.214239e-09
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 1.28955e-18
+rel. change during last iteration : -4.11964e-06
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.0149e-10
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.61194e-19
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_ob_a          = 3.48637e-09      +/- 1.826e-10    (5.237%)
+p_ob_b          = 8.21424e-09      +/- 1.542e-09    (18.77%)
+
+correlation matrix of the fit parameters:
+                p_ob_a p_ob_b 
+p_ob_a          1.000 
+p_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'pot_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_poa(x)
+	f_poa(x) = p_oa_a * x + p_oa_b
+fitted parameters initialized with current variable values
+
+   6 1.4739417421e-16  -4.14e-03  4.39e-12    4.049848e-12   3.537653e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 1.47394e-16
+rel. change during last iteration : -4.14447e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.29235e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.84243e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_oa_a          = 4.04985e-12      +/- 4.726e-13    (11.67%)
+p_oa_b          = 3.53765e-08      +/- 2.932e-09    (8.289%)
+
+correlation matrix of the fit parameters:
+                p_oa_a p_oa_b 
+p_oa_a          1.000 
+p_oa_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'pot_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pnl(x)
+	f_pnl(x) = p_nl_a * x + p_nl_b
+fitted parameters initialized with current variable values
+
+   6 6.3178751294e-14  -4.68e-05  4.39e-12    3.798790e-10  -4.586660e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 6.31788e-14
+rel. change during last iteration : -4.67943e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 8.8867e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 7.89734e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_nl_a          = 3.79879e-10      +/- 9.784e-12    (2.576%)
+p_nl_b          = -4.58666e-08     +/- 6.071e-08    (132.4%)
+
+correlation matrix of the fit parameters:
+                p_nl_a p_nl_b 
+p_nl_a          1.000 
+p_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'pot_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pna(x)
+	f_pna(x) = p_na_a * x + p_na_b
+fitted parameters initialized with current variable values
+
+   6 4.3938568490e-14  -1.62e-03  4.39e-12    3.366768e-10  -2.643045e-07
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 4.39386e-14
+rel. change during last iteration : -1.62251e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 7.41102e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 5.49232e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_na_a          = 3.36677e-10      +/- 8.159e-12    (2.423%)
+p_na_b          = -2.64304e-07     +/- 5.063e-08    (19.15%)
+
+correlation matrix of the fit parameters:
+                p_na_a p_na_b 
+p_na_a          1.000 
+p_na_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'gaus_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gol(x)
+	f_gol(x) = g_ol_a * x + g_ol_b
+fitted parameters initialized with current variable values
+
+   6 3.0944002893e-16  -3.87e-04  4.39e-12    3.614463e-10   2.122847e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 3.0944e-16
+rel. change during last iteration : -3.86691e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 6.21933e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3.868e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_ol_a          = 3.61446e-10      +/- 6.847e-13    (0.1894%)
+g_ol_b          = 2.12285e-08      +/- 4.249e-09    (20.01%)
+
+correlation matrix of the fit parameters:
+                g_ol_a g_ol_b 
+g_ol_a          1.000 
+g_ol_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'gaus_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gob(x)
+	f_gob(x) = g_ob_a * log(x) + g_ob_b
+fitted parameters initialized with current variable values
+
+   5 1.2751540470e-18  -5.44e-09  9.26e-14    8.746557e-09  -1.062003e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 1.27515e-18
+rel. change during last iteration : -5.43726e-14
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.99242e-10
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.59394e-19
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_ob_a          = 8.74656e-09      +/- 1.816e-10    (2.076%)
+g_ob_b          = -1.062e-08       +/- 1.534e-09    (14.44%)
+
+correlation matrix of the fit parameters:
+                g_ob_a g_ob_b 
+g_ob_a          1.000 
+g_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'gaus_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_goa(x)
+	f_goa(x) = g_oa_a * x + g_oa_b
+fitted parameters initialized with current variable values
+
+   6 1.2971202500e-15  -1.10e-04  4.39e-12    3.730647e-10   2.227493e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 1.29712e-15
+rel. change during last iteration : -1.10226e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.27334e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.6214e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_oa_a          = 3.73065e-10      +/- 1.402e-12    (0.3758%)
+g_oa_b          = 2.22749e-08      +/- 8.699e-09    (39.05%)
+
+correlation matrix of the fit parameters:
+                g_oa_a g_oa_b 
+g_oa_a          1.000 
+g_oa_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'gaus_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gnl(x)
+	f_gnl(x) = g_nl_a * x + g_nl_b
+fitted parameters initialized with current variable values
+
+   6 2.1776366253e-15  -1.77e-04  4.39e-12    3.756016e-10  -1.017967e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 2.17764e-15
+rel. change during last iteration : -1.77033e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.64986e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.72205e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_nl_a          = 3.75602e-10      +/- 1.816e-12    (0.4836%)
+g_nl_b          = -1.01797e-08     +/- 1.127e-08    (110.7%)
+
+correlation matrix of the fit parameters:
+                g_nl_a g_nl_b 
+g_nl_a          1.000 
+g_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:02:00 2026
+
+
+FIT:    data read from 'gaus_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gna(x)
+	f_gna(x) = g_na_a * x + g_na_b
+fitted parameters initialized with current variable values
+
+   6 5.1518379168e-15  -8.78e-05  4.39e-12    3.744063e-10   3.183460e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 5.15184e-15
+rel. change during last iteration : -8.77566e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 2.53768e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 6.4398e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_na_a          = 3.74406e-10      +/- 2.794e-12    (0.7462%)
+g_na_b          = 3.18346e-08      +/- 1.734e-08    (54.46%)
+
+correlation matrix of the fit parameters:
+                g_na_a g_na_b 
+g_na_a          1.000 
+g_na_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:47 2026
+
+
+FIT:    data read from 'unif_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uol(x)
+	f_uol(x) = u_ol_a * x + u_ol_b
+fitted parameters initialized with current variable values
+
+   6 8.3676151725e-15  -2.02e-05  4.39e-12    3.693603e-10  -3.369067e-09
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 8.36762e-15
+rel. change during last iteration : -2.02122e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.23412e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.04595e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_ol_a          = 3.6936e-10       +/- 3.561e-12    (0.964%)
+u_ol_b          = -3.36907e-09     +/- 2.209e-08    (655.8%)
+
+correlation matrix of the fit parameters:
+                u_ol_a u_ol_b 
+u_ol_a          1.000 
+u_ol_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:47 2026
+
+
+FIT:    data read from 'unif_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uob(x)
+	f_uob(x) = u_ob_a * log(x) + u_ob_b
+fitted parameters initialized with current variable values
+
+   4 7.7062944675e-17  -5.66e-02  9.26e-13    8.229787e-09   6.138937e-09
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 7.70629e-17
+rel. change during last iteration : -5.65908e-07
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.10369e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 9.63287e-18
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_ob_a          = 8.22979e-09      +/- 1.411e-09    (17.15%)
+u_ob_b          = 6.13894e-09      +/- 1.192e-08    (194.2%)
+
+correlation matrix of the fit parameters:
+                u_ob_a u_ob_b 
+u_ob_a          1.000 
+u_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:47 2026
+
+
+FIT:    data read from 'unif_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_uoa(x)
+	f_uoa(x) = u_oa_a * x + u_oa_b
+fitted parameters initialized with current variable values
+
+   5 1.0401287403e-14  -6.68e-01  4.39e-11    3.771648e-10   1.242151e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 1.04013e-14
+rel. change during last iteration : -6.68075e-06
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.60577e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.30016e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_oa_a          = 3.77165e-10      +/- 3.97e-12     (1.053%)
+u_oa_b          = 1.24215e-08      +/- 2.463e-08    (198.3%)
+
+correlation matrix of the fit parameters:
+                u_oa_a u_oa_b 
+u_oa_a          1.000 
+u_oa_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'unif_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_unl(x)
+	f_unl(x) = u_nl_a * x + u_nl_b
+fitted parameters initialized with current variable values
+
+   6 2.4418587854e-15  -1.56e-05  4.39e-12    3.642140e-10   1.633693e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 2.44186e-15
+rel. change during last iteration : -1.56259e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.74709e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3.05232e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_nl_a          = 3.64214e-10      +/- 1.923e-12    (0.5281%)
+u_nl_b          = 1.63369e-08      +/- 1.193e-08    (73.05%)
+
+correlation matrix of the fit parameters:
+                u_nl_a u_nl_b 
+u_nl_a          1.000 
+u_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'unif_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_una(x)
+	f_una(x) = u_na_a * x + u_na_b
+fitted parameters initialized with current variable values
+
+   6 1.7815152922e-16  -2.10e-03  4.39e-12    3.697205e-10   2.988247e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 1.78152e-16
+rel. change during last iteration : -2.10446e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.719e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.22689e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+u_na_a          = 3.6972e-10       +/- 5.195e-13    (0.1405%)
+u_na_b          = 2.98825e-08      +/- 3.224e-09    (10.79%)
+
+correlation matrix of the fit parameters:
+                u_na_a u_na_b 
+u_na_a          1.000 
+u_na_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'pot_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pol(x)
+	f_pol(x) = p_ol_a * sqrt(x) + p_ol_b
+fitted parameters initialized with current variable values
+
+   4 6.4639206129e-17  -1.40e-06  2.98e-12    5.436747e-10   1.614121e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 6.46392e-17
+rel. change during last iteration : -1.39546e-11
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 2.84252e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 8.0799e-18
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_ol_a          = 5.43675e-10      +/- 4.229e-11    (7.779%)
+p_ol_b          = 1.61412e-08      +/- 3.136e-09    (19.43%)
+
+correlation matrix of the fit parameters:
+                p_ol_a p_ol_b 
+p_ol_a          1.000 
+p_ol_b         -0.958  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'pot_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pob(x)
+	f_pob(x) = p_ob_a * log(x) + p_ob_b
+fitted parameters initialized with current variable values
+
+   4 1.2895549349e-18  -1.33e-01  1.93e-12    3.486372e-09   8.214239e-09
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 1.28955e-18
+rel. change during last iteration : -1.32887e-06
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.0149e-10
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.61194e-19
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_ob_a          = 3.48637e-09      +/- 1.826e-10    (5.237%)
+p_ob_b          = 8.21424e-09      +/- 1.542e-09    (18.77%)
+
+correlation matrix of the fit parameters:
+                p_ob_a p_ob_b 
+p_ob_a          1.000 
+p_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'pot_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_poa(x)
+	f_poa(x) = p_oa_a * sqrt(x) + p_oa_b
+fitted parameters initialized with current variable values
+
+   4 1.0645729046e-16  -3.31e-07  2.98e-12    5.554970e-10   1.818212e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 1.06457e-16
+rel. change during last iteration : -3.31174e-12
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.6479e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.33072e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_oa_a          = 5.55497e-10      +/- 5.427e-11    (9.77%)
+p_oa_b          = 1.81821e-08      +/- 4.025e-09    (22.14%)
+
+correlation matrix of the fit parameters:
+                p_oa_a p_oa_b 
+p_oa_a          1.000 
+p_oa_b         -0.958  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'pot_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pnl(x)
+	f_pnl(x) = p_nl_a * x + p_nl_b
+fitted parameters initialized with current variable values
+
+   6 6.3178751294e-14  -4.68e-05  4.39e-12    3.798790e-10  -4.586660e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 6.31788e-14
+rel. change during last iteration : -4.67943e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 8.8867e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 7.89734e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_nl_a          = 3.79879e-10      +/- 9.784e-12    (2.576%)
+p_nl_b          = -4.58666e-08     +/- 6.071e-08    (132.4%)
+
+correlation matrix of the fit parameters:
+                p_nl_a p_nl_b 
+p_nl_a          1.000 
+p_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'pot_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_pna(x)
+	f_pna(x) = p_na_a * x + p_na_b
+fitted parameters initialized with current variable values
+
+   6 4.3938568490e-14  -1.62e-03  4.39e-12    3.366768e-10  -2.643045e-07
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 4.39386e-14
+rel. change during last iteration : -1.62251e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 7.41102e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 5.49232e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+p_na_a          = 3.36677e-10      +/- 8.159e-12    (2.423%)
+p_na_b          = -2.64304e-07     +/- 5.063e-08    (19.15%)
+
+correlation matrix of the fit parameters:
+                p_na_a p_na_b 
+p_na_a          1.000 
+p_na_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'gaus_ord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gol(x)
+	f_gol(x) = g_ol_a * x + g_ol_b
+fitted parameters initialized with current variable values
+
+   6 3.0944002893e-16  -3.87e-04  4.39e-12    3.614463e-10   2.122847e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 3.0944e-16
+rel. change during last iteration : -3.86691e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 6.21933e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3.868e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_ol_a          = 3.61446e-10      +/- 6.847e-13    (0.1894%)
+g_ol_b          = 2.12285e-08      +/- 4.249e-09    (20.01%)
+
+correlation matrix of the fit parameters:
+                g_ol_a g_ol_b 
+g_ol_a          1.000 
+g_ol_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'gaus_ord_bin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gob(x)
+	f_gob(x) = g_ob_a * log(x) + g_ob_b
+fitted parameters initialized with current variable values
+
+   5 1.2751540470e-18  -5.44e-09  9.26e-14    8.746557e-09  -1.062003e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 1.27515e-18
+rel. change during last iteration : -5.43726e-14
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.99242e-10
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.59394e-19
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_ob_a          = 8.74656e-09      +/- 1.816e-10    (2.076%)
+g_ob_b          = -1.062e-08       +/- 1.534e-09    (14.44%)
+
+correlation matrix of the fit parameters:
+                g_ob_a g_ob_b 
+g_ob_a          1.000 
+g_ob_b         -0.997  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'gaus_ord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_goa(x)
+	f_goa(x) = g_oa_a * x + g_oa_b
+fitted parameters initialized with current variable values
+
+   6 1.2971202500e-15  -1.10e-04  4.39e-12    3.730647e-10   2.227493e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 1.29712e-15
+rel. change during last iteration : -1.10226e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.27334e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.6214e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_oa_a          = 3.73065e-10      +/- 1.402e-12    (0.3758%)
+g_oa_b          = 2.22749e-08      +/- 8.699e-09    (39.05%)
+
+correlation matrix of the fit parameters:
+                g_oa_a g_oa_b 
+g_oa_a          1.000 
+g_oa_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'gaus_noord_lin.log'  using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gnl(x)
+	f_gnl(x) = g_nl_a * x + g_nl_b
+fitted parameters initialized with current variable values
+
+   6 2.1776366253e-15  -1.77e-04  4.39e-12    3.756016e-10  -1.017967e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 2.17764e-15
+rel. change during last iteration : -1.77033e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.64986e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.72205e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_nl_a          = 3.75602e-10      +/- 1.816e-12    (0.4836%)
+g_nl_b          = -1.01797e-08     +/- 1.127e-08    (110.7%)
+
+correlation matrix of the fit parameters:
+                g_nl_a g_nl_b 
+g_nl_a          1.000 
+g_nl_b         -0.886  1.000 
+
+
+*******************************************************************************
+Wed Dec  9 20:12:48 2026
+
+
+FIT:    data read from 'gaus_noord_auto.log' using 1:3
+        format = x:z
+        x range restricted to [500.000 : 10500.0]
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f_gna(x)
+	f_gna(x) = g_na_a * x + g_na_b
+fitted parameters initialized with current variable values
+
+   6 5.1518379168e-15  -8.78e-05  4.39e-12    3.744063e-10   3.183460e-08
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 5.15184e-15
+rel. change during last iteration : -8.77566e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 2.53768e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 6.4398e-16
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+g_na_a          = 3.74406e-10      +/- 2.794e-12    (0.7462%)
+g_na_b          = 3.18346e-08      +/- 1.734e-08    (54.46%)
+
+correlation matrix of the fit parameters:
+                g_na_a g_na_b 
+g_na_a          1.000 
+g_na_b         -0.886  1.000 
